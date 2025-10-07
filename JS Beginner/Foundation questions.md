@@ -1,4 +1,3 @@
-````markdown
 # 🧠 JavaScript Practice Problems
 
 A curated collection of **beginner to medium-level JavaScript problems** with clear solutions and explanations.  
